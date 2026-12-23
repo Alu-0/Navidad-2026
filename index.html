@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#3b1023">
+    <meta name="description" content="Una sorpresa navideña preparada con mucho cariño para Andrea.">
+    <title>Una Navidad para Andrea ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+    <div id="snow-container"></div>
+    <div class="ambient-glow"></div>
+    <div class="christmas-lights" aria-hidden="true">
+        <span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span>
+    </div>
+    <div class="decor decor-left">❄</div>
+    <div class="decor decor-right">✧</div>
+    <main class="container">
+        <section class="welcome scene" id="welcome">
+            <div class="small-star">✧ ✦ ✧</div>
+            <p class="eyebrow">✨UNA NAVIDAD PARA TI✨</p>
+            <h1>Para una persona<br>que ocupa un lugar<br>muy especial en mi corazón...</h1>
+            <div class="heart-decoration">♡</div>
+            <h2>❤️Andrea❤️</h2>
+            <p class="intro">
+                Esta Navidad preparé algo para ti, un pequeño detalle hecho con mucho cariño y pensando especialmente en ti.
+            </p>
+            <div class="envelope-wrapper">
+                <div class="envelope" id="envelope">
+                    <div class="envelope-back"></div>
+                    <div class="letter-preview">❤️</div>
+                    <div class="envelope-front"></div>
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-seal">♥</div>
+                </div>
+            </div>
+            <button class="primary-button" id="openButton">
+                Abrir mi regalo <span>♡</span>
+            </button>
+            <p class="footer-note">✨Hecho especialmente para ti ✨</p>
+        </section>
+        <section class="gift-section scene hidden" id="giftSection">
+            <div class="small-star">✧ ✦ ✧</div>
+            <p class="eyebrow">✨UN PEQUEÑO DETALLE PARA TI✨</p>
+            <div class="gift-container">
+                <div class="gift" id="gift">
+                    <div class="gift-lid"></div>
+                    <div class="gift-box"></div>
+                    <div class="gift-ribbon"></div>
+                    <div class="gift-bow">🎀</div>
+                </div>
+            </div>
+            <h2>Un regalo hecho<br>con el corazón</h2>
+            <p class="gift-message">
+                Quería regalarte algo diferente, algo que llevara un poquito de todo el cariño que siento por ti.
+            </p>
+            <button class="primary-button" id="readLetterButton">
+                Descubrir mi carta <span>♡</span>
+            </button>
+            <p class="footer-note">❤️Con mucho amor, para ti❤️</p>
+        </section>
+        <section class="letter-section scene hidden" id="letterSection">
+            <div class="letter-card">
+                <div class="letter-top">✧ UNA CARTA PARA TI ✧</div>
+                <div class="letter-decoration">🌹</div>
+                <h2>Para mi querida Andrea</h2>
+                <div class="separator">♡ ❄ ♡</div>
+                <div class="letter-content">
+                    <p>Mi amor,</p>
+                    <p>
+                        Esta Navidad quería regalarte algo que fuera más allá de un simple detalle. 
+                        Quería dejarte un pedacito de mí en estas palabras.
+                    </p>
+                    <p>
+                        Aunque a veces la distancia nos separe, 
+                        me hace feliz saber que tengo a alguien como tú en mi vida. 
+                        Me encantan nuestras conversaciones, nuestras risas y esos pequeños momentos que, 
+                        sin darnos cuenta, terminan significando tanto.
+                    </p>
+                    <p>
+                        Sé que no todos los días son perfectos, pero hay algo que tengo claro, 
+                        eres alguien a quien quiero muchísimo y con quien deseo seguir compartiendo momentos, 
+                        experiencias y recuerdos bonitos.
+                    </p>
+                     <p>
+                        Ojalá esta sea una de muchas Navidades en las que pueda 
+                        recordarte lo especial que eres para mí.
+                    </p>
+                     <p>
+                        Gracias por llegar a mi vida y permitirme formar parte de la tuya.
+                    </p>
+                    <p>
+                        Te quiero muchísimo, Andrea❤️
+                    </p>
+                </div>
+                <div class="signature">
+                    Con todo mi cariño,
+                    <strong>Alonso❤️</strong>
+                </div>
+                <div class="letter-bottom">❄ ✧ ❄</div>
+            </div>
+            <button class="back-button" id="backButton">
+                Volver a la portada
+            </button>
+        </section>
+    </main>
+    <div class="christmas-tree" aria-hidden="true">
+        <div class="tree-star">★</div>
+        <div class="tree-body">
+            <span class="ornament ornament-one"></span>
+            <span class="ornament ornament-two"></span>
+            <span class="ornament ornament-three"></span>
+            <span class="ornament ornament-four"></span>
+        </div>
+        <div class="tree-trunk"></div>
+    </div>
+    <audio id="backgroundMusic" src="assets/audio/navidad.mp3" loop preload="metadata"></audio>
+    <button class="home-button" id="homeButton" type="button" aria-label="Volver al inicio" title="Volver al inicio">⌂</button>
+    <div class="music-player" id="musicPlayer">
+        <div class="music-panel" id="musicPanel">
+            <div class="music-heading">♫ NUESTRA CANCIÓN</div>
+            <input class="music-progress" id="musicProgress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Progreso de la canción">
+            <div class="music-controls">
+                <span id="musicTime">0:00 / 0:00</span>
+                <label for="musicVolume">Vol.</label>
+                <input id="musicVolume" type="range" min="0" max="1" value="0.7" step="0.01" aria-label="Volumen">
+            </div>
+        </div>
+        <button class="music-button" id="musicButton" type="button" aria-label="Reproducir música" aria-pressed="false" title="Reproducir música">♫</button>
+    </div>
+    <script src="assets/js/navigation.js" defer></script>
+    <script src="assets/js/music.js" defer></script>
+    <script src="assets/js/snow.js" defer></script>
+    <script src="assets/js/effects.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>

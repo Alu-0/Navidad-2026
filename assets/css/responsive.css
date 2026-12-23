@@ -1,0 +1,40 @@
+@media (max-width: 600px) {
+    .container {
+        padding: 75px 18px 100px;
+    }
+    .welcome h2 {
+        font-size: 48px;
+    }
+    .christmas-lights {
+        font-size: 17px;
+    }
+    .christmas-tree {
+        right: 5px;
+        bottom: 5px;
+        transform: scale(.7);
+        transform-origin: bottom right;
+        opacity: .6;
+    }
+    .decor-left {
+        left: 2%;
+        font-size: 28px;
+    }
+    .decor-right {
+        right: 2%;
+        font-size: 35px;
+    }
+    .letter-card {
+        padding: 27px 20px;
+    }
+    .letter-content {
+        font-size: 13px;
+    }
+}
+@media (max-width: 600px) { .christmas-tree { left: -8px; right: auto; transform: scale(.62); transform-origin: bottom left; opacity: .55; } .music-player { right: 12px; bottom: 12px; } .home-button { right: 12px; top: 66px; left: auto; bottom: auto; width: 44px; height: 44px; } .music-panel { width: min(215px, calc(100vw - 90px)); } .container { padding-bottom: 105px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+
+@media (max-width: 600px) {
+    .music-player { right: 12px; bottom: 12px; }
+    .music-panel { width: min(215px, calc(100vw - 90px)); }
+    .home-button { top: 66px; right: 12px; width: 44px; height: 44px; }
+}
